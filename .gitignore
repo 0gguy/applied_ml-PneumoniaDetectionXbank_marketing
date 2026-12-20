@@ -1,0 +1,37 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Operating system files
+__MACOSX/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Temporary and editor files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Dataset archives
+*.zip
+
+# Original datasets
+/Pneumonia-Detection/train/
+/Pneumonia-Detection/val/
+/Pneumonia-Detection/test/
+# Bank Marketing CSV (4.4 MB) is kept so the notebook runs with its relative path
+
+# Checkpoints: keep only the final selected CNN (learning rate 0.0003)
+# (the directory must be ignored via /* so the negation below can work)
+/Pneumonia-Detection/checkpoints/*
+!/Pneumonia-Detection/checkpoints/cnn_lr0003.pt
+
+# Image-level records and large outputs
+/Pneumonia-Detection/results/test_predictions.csv
+/Pneumonia-Detection/results/gradcam_examples.png
